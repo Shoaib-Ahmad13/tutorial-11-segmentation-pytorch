@@ -1,0 +1,115 @@
+{
+  "model": "deeplabv3_resnet101",
+  "weights": "COCO_WITH_VOC_LABELS_V1",
+  "params": 60996202,
+  "architecture_shapes": {
+    "input": [
+      1,
+      3,
+      520,
+      542
+    ],
+    "backbone 'aux'": [
+      1,
+      1024,
+      65,
+      68
+    ],
+    "backbone 'out'": [
+      1,
+      2048,
+      65,
+      68
+    ],
+    "ASPP 1x1 conv": [
+      1,
+      256,
+      65,
+      68
+    ],
+    "ASPP 3x3 conv, rate 12": [
+      1,
+      256,
+      65,
+      68
+    ],
+    "ASPP 3x3 conv, rate 24": [
+      1,
+      256,
+      65,
+      68
+    ],
+    "ASPP 3x3 conv, rate 36": [
+      1,
+      256,
+      65,
+      68
+    ],
+    "ASPP image pooling": [
+      1,
+      256,
+      65,
+      68
+    ],
+    "ASPP concat + 1x1 projection": [
+      1,
+      256,
+      65,
+      68
+    ],
+    "classifier (21 classes)": [
+      1,
+      21,
+      65,
+      68
+    ],
+    "upsampled output 'out'": [
+      1,
+      21,
+      520,
+      542
+    ]
+  },
+  "images": [
+    {
+      "image": "FudanPed00001.png",
+      "size": [
+        536,
+        559
+      ],
+      "seconds": 3.994084267000005,
+      "classes": {
+        "background": 0.8963868047953435,
+        "person": 0.1036131952046565
+      },
+      "mean_confidence": 0.9855614900588989
+    },
+    {
+      "image": "PennPed00011.png",
+      "size": [
+        376,
+        508
+      ],
+      "seconds": 2.6094704050000246,
+      "classes": {
+        "background": 0.8753874183280281,
+        "person": 0.12461258167197185
+      },
+      "mean_confidence": 0.9734420776367188
+    },
+    {
+      "image": "PennPed00066.png",
+      "size": [
+        375,
+        428
+      ],
+      "seconds": 2.867643092000037,
+      "classes": {
+        "background": 0.67801246105919,
+        "bicycle": 0.0629968847352025,
+        "person": 0.25899065420560746
+      },
+      "mean_confidence": 0.9390893578529358
+    }
+  ]
+}

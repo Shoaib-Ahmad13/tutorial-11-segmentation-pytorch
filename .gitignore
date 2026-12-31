@@ -1,0 +1,12 @@
+# datasets are regenerated / downloaded (see README)
+data/*
+!data/.gitkeep
+# my own photos are private: data/blue_marker/ is never committed
+# large weights: re-create with the scripts (Mask R-CNN is 176 MB, over GitHub's 100 MB limit)
+results/models/*_raw.pt
+results/models/maskrcnn_shapes.pt
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
